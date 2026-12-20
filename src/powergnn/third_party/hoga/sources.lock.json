@@ -1,0 +1,26 @@
+{
+  "repository": "cornell-zhang/HOGA",
+  "commit": "2eb79e9d9af404431200bc771a6102ec167e4bcc",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/cornell-zhang/HOGA/2eb79e9d9af404431200bc771a6102ec167e4bcc/LICENSE",
+      "sha256": "72d6ac3deb1ac142d4f34544a0ac2e29e09fc53c9e249855f26dd38a0888a3be"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/cornell-zhang/HOGA/2eb79e9d9af404431200bc771a6102ec167e4bcc/README.md",
+      "sha256": "1f9ab9b87522d68a4dfacd6e699ae74d304a076521253e09286a68e20507c441"
+    },
+    {
+      "path": "model.py",
+      "url": "https://raw.githubusercontent.com/cornell-zhang/HOGA/2eb79e9d9af404431200bc771a6102ec167e4bcc/model.py",
+      "sha256": "ace5915e4121f9f42998e016e8c0056e6d19f40510507cf2de245f095ad07102"
+    },
+    {
+      "path": "utils.py",
+      "url": "https://raw.githubusercontent.com/cornell-zhang/HOGA/2eb79e9d9af404431200bc771a6102ec167e4bcc/utils.py",
+      "sha256": "10afd9ef2808e938e744017645d6ae869b284d330cd87587e0d1e565d151abe9"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powergnn"
+version = "0.1.0"
+description = "Physics-anchored GNN for dynamic power of EPFL and PULP combinational netlists"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1"]
+
+[project.scripts]
+powergnn = "powergnn.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+powergnn = ["families.json", "third_party/hoga/LICENSE", "third_party/hoga/sources.lock.json"]
